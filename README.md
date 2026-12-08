@@ -135,7 +135,7 @@ This project helped me:
 **[Nidhi Kachhi]**  
 📧 Email:[haldkarnidhi@gmail.com](mailto:haldkarnidhi@gmail.com)  
 
-🌐 GitHub: [github.com/Np2002](https://github.com/Np2002)
+🌐 GitHub: [github.com/Np2002](https://github.com/nidhi-kachhi)
 
 📎 LinkedIn: [linkedin.com/in/nidhi-kachhi](https://www.linkedin.com/in/nidhi-kachhi/)
 
